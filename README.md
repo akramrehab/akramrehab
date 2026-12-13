@@ -5,7 +5,7 @@ A Student and a boilogiest, <br>Studying Boilogy in University of Msila "https:/
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)]([https://facebook.com/anesbengasmi](https://www.facebook.com/share/1DDPF7tuyn/)) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/qafrux/)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)]([https://www.facebook.com/share/1DDPF7tuyn]) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/qafrux/)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=mstrbyn02-art&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
